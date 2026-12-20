@@ -1,0 +1,6 @@
+{
+  "name": "Namma Sivakasi",
+  "description": "Civic complaint registration, routing, and tracking app for Sivakasi citizens, administrators, and department staff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

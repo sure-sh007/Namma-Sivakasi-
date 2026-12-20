@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Namma Sivakasi</string>
+    <string name="app_title_upper">NAMMA SIVAKASI</string>
+    <string name="app_tagline">Our City. Our Voice. Our Responsibility.</string>
+    <string name="banner_tagline">Together for a Better Sivakasi</string>
+    <string name="local_mode_notice">Local Storage Mode: Data stays on this device. Cloud sync and multi-device login require Firebase.</string>
+    <string name="action_report_problem">Report a Problem</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_register">Create Citizen Account</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="action_submit_complaint">Submit Complaint</string>
+    <string name="action_use_gps">Use GPS</string>
+    <string name="action_add_photo">Tap to add photo (JPEG / PNG)</string>
+    <string name="action_mark_all_read">Mark all read</string>
+    <string name="cd_app_logo">Namma Sivakasi emblem</string>
+    <string name="cd_skyline_banner">Sivakasi civic skyline illustration</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_complaint_photo">Complaint evidence photo</string>
+    <string name="cd_completion_photo">Completion evidence photo</string>
+</resources>
